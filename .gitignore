@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller files
+build/
+dist/
+*.spec
+
+# Temporary runtime files
+temp_scanned_*.jpg
+check_v.png
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
